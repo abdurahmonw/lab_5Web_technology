@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a tour with Registan Travel in Tashkent">
+  <title>Registan Travel - Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Registan Travel</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="booking.html" class="active">Booking</a>
+    </nav>
+  </header>
+
+  <main class="booking-container" id="booking-page">
+    <h1>Book Your Tour</h1>
+
+    <form class="booking-form" id="booking-form" novalidate>
+      <div class="form-group">
+        <label for="full-name" class="required">Full Name</label>
+        <input type="text" id="full-name" name="fullName" placeholder="Enter your name">
+      </div>
+
+      <div class="form-group">
+        <label for="email" class="required">Email</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com">
+      </div>
+
+      <div class="form-group">
+        <label for="tour" class="required">Tour</label>
+        <select id="tour" name="tour">
+          <option value="Old Tashkent Walk" data-price="35">Old Tashkent Walk ($35 USD)</option>
+          <option value="Registan &amp; Gur-e-Amir" data-price="120">Registan &amp; Gur-e-Amir ($120 USD)</option>
+          <option value="Khiva Itchan Kala" data-price="210">Khiva Itchan Kala ($210 USD)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="travellers" class="required">Number of Travellers (1-12)</label>
+        <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+      </div>
+
+      <div class="form-group">
+        <label for="travel-date" class="required">Preferred Date</label>
+        <input type="date" id="travel-date" name="travelDate">
+      </div>
+
+      <div class="price-box" id="live-price">Total: 1 &times; $35 USD = $35 USD</div>
+
+      <button type="submit" class="btn-submit">Submit Booking</button>
+
+      <div class="message-box" id="form-message" role="alert" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>Registan Travel &bull; Tashkent, Uzbekistan</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
